@@ -1,0 +1,1 @@
+No .ico is included yet. Remove the icon setting from package.json or add your own public/icon.ico before building.
