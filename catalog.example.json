@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "your-first-game",
+      "title": "Your First Game",
+      "description": "Replace this entry with one of your own games.",
+      "version": "1.0.0",
+      "genre": "Adventure",
+      "coverUrl": "https://YOUR-HOST.example/covers/your-first-game.jpg",
+      "downloadUrl": "https://YOUR-HOST.example/games/your-first-game-1.0.0.zip",
+      "sha256": "REPLACE_WITH_REAL_64_CHARACTER_SHA256_HASH",
+      "executable": "YourFirstGame.exe"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saudplay Launcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">S</div><div><b>SAUDPLAY</b><small>GAMES PLATFORM</small></div></div>
+    <div class="user-mini"><div class="avatar" id="side-avatar">G</div><div class="user-mini-copy"><b id="side-name">Guest Player</b><small id="side-status">Offline profile</small></div><span class="online-dot"></span></div>
+    <div class="nav-label">DISCOVER</div>
+    <button class="nav active" data-tab="store"><span class="nav-icon">▦</span><span>Store</span></button>
+    <button class="nav" data-tab="library"><span class="nav-icon">▣</span><span>Library</span><span class="nav-count" id="library-count">0</span></button>
+    <button class="nav" data-tab="downloads"><span class="nav-icon">⇩</span><span>Downloads</span></button>
+    <div class="nav-label nav-gap">YOUR SPACE</div>
+    <button class="nav" data-tab="wishlist"><span class="nav-icon">♡</span><span>Wishlist</span></button>
+    <button class="nav" data-tab="achievements"><span class="nav-icon">♜</span><span>Achievements</span></button>
+    <button class="nav" data-tab="friends"><span class="nav-icon">♧</span><span>Friends</span></button>
+    <div class="sidebar-bottom">
+      <button class="nav" data-tab="profile"><span class="nav-icon">◉</span><span>My profile</span></button>
+      <button class="nav" data-tab="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+      <div class="sidebar-foot">SAUDPLAY CLIENT <span>0.2.0</span></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">SAUDPLAY <span>/</span> <b id="page-title">STORE</b></div>
+      <div class="top-actions"><label class="search"><span>⌕</span><input id="search-input" placeholder="Search games..." autocomplete="off"></label><button class="icon-button" id="top-profile" title="Profile">◉</button></div>
+    </header>
+    <section class="content">
+      <section id="store-view" class="view">
+        <div class="hero">
+          <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> THE HOME OF SAUDPLAY ORIGINALS</div><h1>YOUR NEXT<br><em>ADVENTURE.</em></h1><p>Discover games made by Saudplay. Build your collection, keep your games updated, and play your next favorite.</p><button class="primary" id="browse-button">EXPLORE THE STORE <span>→</span></button></div>
+          <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-symbol">S</div><div class="hero-caption">SAUDPLAY<br><b>ORIGINALS</b></div></div>
+          <div class="hero-index">01 <span>/</span> SAUDPLAY COLLECTION</div>
+        </div>
+        <div class="store-toolbar"><div><div class="eyebrow">THE COLLECTION</div><h2>Featured games</h2></div><div class="filters"><button class="filter active" data-filter="all">All games</button><button class="filter" data-filter="installed">Installed</button><button class="filter" data-filter="available">Available</button></div></div>
+        <div id="store-grid" class="game-grid"></div>
+      </section>
+      <section id="generic-view" class="view hidden">
+        <div class="page-heading"><div class="eyebrow" id="view-eyebrow">YOUR COLLECTION</div><h1 id="view-title">Your library</h1><p id="view-subtitle">All your games in one place.</p></div>
+        <div id="generic-grid" class="game-grid"></div>
+        <div id="empty-state" class="empty-state hidden"><div class="empty-icon">▣</div><h2>Nothing here yet</h2><p>Your collection will show up here when you add games.</p><button class="primary" id="empty-store-button">VISIT THE STORE <span>→</span></button></div>
+        <div id="downloads-list" class="downloads-list hidden"></div>
+        <div id="feature-panel" class="feature-panel hidden"></div>
+      </section>
+      <footer>SAUDPLAY <span>MADE FOR PLAYERS · BUILT FOR YOUR GAMES</span></footer>
+    </section>
+  </main>
+  <div id="game-modal" class="modal hidden"><div class="modal-backdrop" data-close="1"></div><section class="modal-card"><button class="modal-close" data-close="1">×</button><div id="modal-content"></div></section></div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="online.bundle.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

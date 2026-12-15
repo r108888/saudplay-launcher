@@ -1,0 +1,48 @@
+{
+  "name": "saudplay-launcher",
+  "version": "0.3.0",
+  "description": "Saudplay PC game platform",
+  "main": "src/main.js",
+  "author": "Saudplay",
+  "license": "MIT",
+  "scripts": {
+    "build:online": "node scripts/build-online.js",
+    "start": "npm run build:online && electron .",
+    "dist": "npm run build:online && electron-builder --win nsis",
+    "pack": "npm run build:online && electron-builder --dir"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.25.0"
+  },
+  "dependencies": {
+    "extract-zip": "^2.0.1",
+    "@supabase/supabase-js": "^2.57.0"
+  },
+  "build": {
+    "appId": "com.saudplay.launcher",
+    "productName": "Saudplay Launcher",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "public/**/*",
+      "scripts/**/*",
+      "supabase/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
